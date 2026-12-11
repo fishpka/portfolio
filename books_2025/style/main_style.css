@@ -43,7 +43,10 @@ body {
     font-family: "Noto Sans TC", sans-serif;
 }
 
-header {
+.portfolio-demo-header {
+    color: #fff;
+    display: grid;
+    place-items: center;
     width: 100%;
     min-width: 100%;
     height: 47px;
@@ -1372,7 +1375,7 @@ section .container {
 
 
 
-.part-wish form {
+.part-wish .reading-goal-form {
     width: 95%;
     margin: 0 auto;
 }

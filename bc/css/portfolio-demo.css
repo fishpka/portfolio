@@ -1,0 +1,9 @@
+.portfolio-demo-note {
+  position: relative;
+  z-index: 1000;
+  margin: 0;
+  padding: 0.65rem 1rem;
+  background: #202124;
+  color: #fff;
+  text-align: center;
+}

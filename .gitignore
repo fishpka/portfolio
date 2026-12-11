@@ -1,2 +1,6 @@
 .DS_Store
 index.html.png
+
+*.psd
+Thumbs.db
+*.pptx_
