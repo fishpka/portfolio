@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>博客來電子書｜Celia Tsai</title>
+<link rel="icon" href="./public/favicon.png"><meta name="description" content="博客來電子書 iOS 首頁設計，並排比較淺色與深色介面。"><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#121211;color:#f0ede8;font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang TC",sans-serif}header,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:16px}header{height:61px;padding:0 4%;background:#191918;border-bottom:1px solid #343431}a,h2,small{color:#f29a78;text-decoration:none}header a:first-child{font-size:17px;color:inherit;font-weight:700}a:hover{text-decoration:underline}main{width:92%;max-width:1080px;margin:auto}.hero{display:grid;grid-template-columns:1fr 35%;align-items:center;gap:6%;padding:clamp(54px,8vw,110px) 0 72px}small{font:bold 12px Arial;letter-spacing:2px;text-transform:uppercase}h1{font-size:clamp(40px,6.25vw,80px);line-height:1.04;margin:12px 0 18px;letter-spacing:-.035em}p{margin:0;color:#b5afa7}.hero p{font-size:clamp(18px,1.7vw,22px);max-width:20em}.cover{position:relative;aspect-ratio:1;overflow:hidden;border-radius:12px;background:linear-gradient(140deg,#fafafa,#e6e6e6 60%,#cacaca);display:block}.cover img{position:absolute;width:53%;border:5px solid #161614;border-radius:8% / 1%;box-shadow:0 10px 28px #17200866;transform-origin:50% 10%;transform:rotate(-10deg);left:5%;top:10%}.cover img+img{left:49%;top:24%;transform:rotate(9deg)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#373632;border:1px solid #373632;border-radius:12px;overflow:hidden}section{padding:clamp(24px,3vw,38px);background:#191918}h2{font-size:29px;line-height:1.2;margin:0 0 10px}article{padding:72px 0 0;scroll-margin-top:20px}.bar{flex-wrap:wrap}.bar h2{margin:0}button{color:inherit;font:inherit;font-size:15px;cursor:pointer;border:1px solid #484743;border-radius:24px;background:transparent;padding:8px 17px}button:hover{border-color:#f29a78}.stage{display:flex;justify-content:center;gap:6%;margin:26px 0;padding:40px 3%;background:#222220;border-radius:14px}.device{width:min(46%,38svh,380px);text-align:center}.screen{aspect-ratio:414/896;overflow:auto;scrollbar-width:none;border-radius:11% / 5%;box-shadow:0 0 0 7px #090909,0 0 0 9px #575752,0 16px 32px #0006}.screen::-webkit-scrollbar{display:none}.screen img{display:block;width:100%}.device p{margin-top:25px;font-size:14px;letter-spacing:1px}footer{padding:22px 0 60px}.bar+p{margin-top:12px}button:focus-visible,.screen:focus-visible{outline:2px solid #f29a78;outline-offset:9px}
+@media(max-width:740px){main{width:89%}.hero,.grid{grid-template-columns:1fr}.hero{gap:30px;padding:46px 0}.cover{width:min(100%,390px);margin:auto}.device{width:46%;min-width:0}.stage{padding:26px 3% 16px;gap:8%}.screen{box-shadow:0 0 0 3px #090909,0 0 0 4px #575752}article{padding-top:46px}h2{font-size:25px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header><a href="./index.html">Celia Tsai</a><a href="./index.html#works">← 返回作品</a></header>
+<main><div class="hero"><div><small>App UI · iOS · Reading</small><h1>博客來電子書</h1><p>從上次讀到的那一頁，到下一本想看的書，讓讀者在首頁就能接續閱讀、探索新書。</p></div>
+<a class="cover" href="#gallery" aria-label="前往黑白雙主題展示"><img src="./public/work/ebooks-light.png" alt="淺色首頁"><img src="./public/work/ebooks-dark.png" alt="深色首頁"></a></div>
+<div class="grid"><section><h2>問題</h2><p>打開電子書 App，有時想繼續讀昨天的書，有時想逛逛新書。如何讓讀者一眼找到進度，也有空間慢慢挑書？</p></section>
+<section><h2>我的角色</h2><p>負責 iOS 電子書首頁的 UI 設計，規劃書架、榜單與主題推薦的版面，並製作淺色與深色兩套介面。</p></section>
+<section><h2>做法</h2><p>將「最近閱讀」放在第一排，用書封下方的綠色進度條提示閱讀位置。想找書時，可從頂端標籤直接跳到感興趣的區塊。</p></section>
+<section><h2>成果</h2><p>完成兩種主題的首頁設計。書封、標題和閱讀進度維持相同位置，深色版以灰階底色區分內容區塊，保留品牌綠作為操作提示。</p></section></div>
+<article id="gallery"><div class="bar"><h2>設計畫面</h2></div>
+<p id="hint"></p><div class="stage"></div><div class="bar"><button id="reset">↑ 回到首頁頂端</button><a href="#gallery" id="full">展開完整長圖 ↓</a></div></article>
+<footer><a href="./index.html#works">瀏覽其他作品 ↗</a><a href="#">回到頁首 ↑</a></footer></main>
+<script>
+const $=s=>document.querySelector(s);
+let progress=0,expanded=false;
+const screens=[...document.querySelectorAll('.cover img')].map((img,i)=>{
+ const d=document.createElement('div');d.className='device';
+ d.innerHTML='<div class="screen" tabindex="0" role="region" aria-label="'+img.alt+'"></div><p>'+['淺色模式','深色模式'][i]+'</p>';
+ $('.stage').append(d);
+ const s=d.firstChild;s.append(img.cloneNode());return s
+});
+function sync(s){const y=progress*(s.scrollHeight-s.clientHeight);if(Math.abs(s.scrollTop-y)>1)s.scrollTop=y}
+function render(){
+ screens.forEach(s=>{s.style.aspectRatio=expanded?'auto':'';s.style.borderRadius=expanded?'8px':'';s.tabIndex=expanded?-1:0;if(!expanded)sync(s)});
+ $('#hint').textContent=expanded?'完整首頁設計稿':'捲動任一手機，另一側會同步顯示相同位置。';
+ $('#full').textContent=expanded?'收合長圖 ↑':'展開完整長圖 ↓';
+}
+screens.forEach(s=>s.onscroll=()=>{if(expanded||!s.clientHeight||s.scrollHeight<=s.clientHeight)return;progress=s.scrollTop/(s.scrollHeight-s.clientHeight);screens.filter(a=>a!==s).forEach(sync)});
+$('#full').onclick=()=>{expanded=!expanded;render()};
+$('#reset').onclick=()=>{progress=0;render();$('#gallery').scrollIntoView()};
+window.onresize=render;
+render();
+</script></html>

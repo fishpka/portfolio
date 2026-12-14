@@ -395,7 +395,7 @@ h2 {
   transition: transform 0.45s ease, filter 0.45s ease;
 }
 
-.work-card:hover img {
+.work-card:hover > img {
   transform: scale(1.06);
   filter: grayscale(0) brightness(0.66);
 }
@@ -883,3 +883,9 @@ footer {
     max-width: 360px;
   }
 }
+
+/* E-book homepage preview */
+.ebook-cover{position:absolute;inset:0;aspect-ratio:1;overflow:hidden;border-radius:12px;background:linear-gradient(140deg,#fafafa,#e6e6e6 60%,#cacaca);display:block}
+.ebook-cover img{position:absolute;height:auto;width:53%;border:5px solid #161614;border-radius:8% / 1%;box-shadow:0 10px 28px #17200866;transform-origin:50% 10%;transform:rotate(-10deg);left:5%;top:10%}
+.ebook-cover img+img{left:49%;top:24%;transform:rotate(9deg)}
+.work-card:has(.ebook-cover) .work-info {background:linear-gradient(transparent,#111e 45%,#111);padding-top:54px}
