@@ -24,7 +24,7 @@
   <body>
     <header class="site-header" aria-label="Site navigation">
       <a class="brand" href="#home">Celia Tsai</a>
-      <nav class="nav">
+      <nav class="nav" aria-label="主要導覽">
         <a href="#services">Skills</a>
         <a href="#works">Works</a>
         <a href="#about">About</a>
@@ -34,15 +34,13 @@
 
     <main>
       <section id="home" class="hero">
-        <picture>
-          <source media="(max-width: 640px)" type="image/avif" srcset="./public/mobile.avif" width="702" height="941" />
-          <source media="(max-width: 640px)" srcset="./public/mobile.png" width="702" height="941" />
-          <source type="image/avif" srcset="./public/main-900.avif 900w, ./public/main-1672.avif 1672w" sizes="100vw" />
-          <img class="hero-image" src="./public/main.png" width="1672" height="941" fetchpriority="high" alt="Celia Tsai portfolio main visual" />
-        </picture>
         <div class="hero-content">
-          <div class="eyebrow">Senior Product Designer · UI/UX · Front-end</div>
-          <h1>Turning complex problems into clear, useful digital products.</h1>
+          <ul class="eyebrow" aria-label="設計專長">
+            <li>Senior Product Designer</li>
+            <li>UI/UX</li>
+            <li>Front-end</li>
+          </ul>
+          <h1>Turning complex problems into <em>clear, useful</em> digital products.</h1>
           <p class="hero-copy">
             我是 Celia，擁有 15+ 年數位產品設計經驗，橫跨電商、媒體與 Beauty Tech。從需求釐清、UX/UI 到前端落地，我擅長把複雜問題轉化成清楚、可實作的產品體驗，也持續探索 AI 與 data-informed design。
           </p>
@@ -95,15 +93,15 @@
           </div>
         </div>
         <div class="work-grid">
-          <a class="work-card" href="./books_2025/index.html" target="_blank" aria-label="Books.com.tw product work" rel="noopener noreferrer">
+          <a class="work-card" href="./work/books-reading-report.html">
             <img src="./public/work/books-thumb.jpg" width="370" height="370" loading="lazy" decoding="async" alt="Books.com.tw product work thumbnail" />
             <div class="work-info">
               <small>Product Design · Ecommerce</small>
-              <h3>博客來／目前產品工作</h3>
-              <p>跨部門協作產品流程，結合 data、AI 與前端落地思維，持續優化使用體驗。</p>
+              <h3>博客來 2025 閱讀報告</h3>
+              <p>將年度閱讀資料轉化為可回顧的故事，串聯個人成就與下一年的閱讀目標。</p>
             </div>
           </a>
-          <a class="work-card" href="https://fishpka.github.io/french" target="_blank" rel="noopener noreferrer">
+          <a class="work-card" href="./work/french.html">
             <img src="./public/work/french.jpg" width="1000" height="1000" loading="lazy" decoding="async" alt="French vocabulary tool project thumbnail" />
             <div class="work-info">
               <small>0→1 Product · Front-end</small>
@@ -111,7 +109,7 @@
               <p>從需求、內容、前端到 Analytics / SEO，獨立打造給真實使用者的小工具。</p>
             </div>
           </a>
-          <a class="work-card" href="https://www.perfectcorp.com/business/technologies/makeup-ar" target="_blank" rel="noopener noreferrer">
+          <a class="work-card" href="./work/perfect-corp.html">
             <img src="./public/work/perfect-thumb.jpg" width="370" height="370" loading="lazy" decoding="async" alt="Perfect Corp project thumbnail" />
             <div class="work-info">
               <small>Beauty Tech · Global Product</small>
@@ -119,7 +117,7 @@
               <p>美妝科技服務頁、品牌頁與國際產品溝通，協助複雜技術更容易被理解。</p>
             </div>
           </a>
-          <a class="work-card" href="health.html" target="_blank" rel="noopener noreferrer">
+          <a class="work-card" href="./health.html">
             <img src="./public/work/health-thumb.jpg" width="370" height="370" loading="lazy" decoding="async" alt="Health 2.0 project thumbnail" />
             <div class="work-info">
               <small>Web / UI Design</small>
@@ -127,7 +125,7 @@
               <p>健康內容平台改版，讓閱讀、導流和手機瀏覽更順。</p>
             </div>
           </a>
-          <a class="work-card" href="https://drive.google.com/file/d/1p4bWMuwKc8EYpLFZ0FzsRqBiPwqOxZaR/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <a class="work-card" href="./work/user-research.html">
             <img src="./public/work/research-thumb.jpg" width="370" height="370" loading="lazy" decoding="async" alt="UX research project thumbnail" />
             <div class="work-info">
               <small>UX Research</small>
@@ -135,7 +133,7 @@
               <p>從招募、訪談到洞察整理，協助團隊看見真正的問題。</p>
             </div>
           </a>
-          <a class="work-card" href="./groupon/GROUPON.html" target="_blank" rel="noopener noreferrer">
+          <a class="work-card" href="./work/groupon.html">
             <img src="./public/work/groupon-thumb.jpg" width="370" height="370" loading="lazy" decoding="async" alt="Groupon project thumbnail" />
             <div class="work-info">
               <small>Ecommerce</small>
@@ -143,7 +141,7 @@
               <p>團購網站與 App UI，讓商品瀏覽、分類與購買流程更清楚。</p>
             </div>
           </a>
-          <a class="work-card" href="taste.html" target="_blank" rel="noopener noreferrer">
+          <a class="work-card" href="./taste.html">
             <img src="./public/work/supertaste-thumb.jpg" width="370" height="370" loading="lazy" decoding="async" alt="Supertaste app project thumbnail" />
             <div class="work-info">
               <small>App UI</small>
@@ -151,7 +149,7 @@
               <p>美食旅遊 App UI，整理探索、收藏與行程資訊。</p>
             </div>
           </a>
-          <a class="work-card" href="https://cars.tvbs.com.tw" target="_blank" rel="noopener noreferrer">
+          <a class="work-card" href="./work/earth-golden-line.html">
             <img src="./public/work/cars-thumb.jpg" width="370" height="370" loading="lazy" decoding="async" alt="TVBS cars project thumbnail" />
             <div class="work-info">
               <small>Media Platform</small>
@@ -159,7 +157,7 @@
               <p>汽車內容平台，處理新聞導流、專題活動與資訊架構。</p>
             </div>
           </a>
-          <a class="work-card" href="./bc/index.html" target="_blank" rel="noopener noreferrer">
+          <a class="work-card" href="./work/visual-design.html">
             <img src="./public/work/beauty-circle-thumb.jpg" width="370" height="370" loading="lazy" decoding="async" alt="Beauty Circle project thumbnail" />
             <div class="work-info">
               <small>Visual / HTML & CSS</small>
@@ -312,6 +310,5 @@
       <span>© 2026 Celia Tsai. All Rights Reserved.</span>
       <a href="#home">Back to top</a>
     </footer>
-    <script defer src="./js/portfolio.js"></script>
   </body>
 </html>
